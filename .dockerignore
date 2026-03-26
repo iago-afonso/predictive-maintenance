@@ -1,0 +1,30 @@
+# Training artefacts not needed at inference time
+models/*.pth
+
+# Raw and processed data (large, not required by the API)
+data/
+
+# Jupyter notebooks and EDA outputs
+notebooks/
+results/
+
+# Python source used only during training
+src/
+scripts/
+
+# Documentation and misc
+docs/
+dashboard/
+README.md
+requirements.txt
+
+# Python cache
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/.ipynb_checkpoints/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.env

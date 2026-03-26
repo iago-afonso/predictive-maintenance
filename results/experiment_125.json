@@ -1,0 +1,17 @@
+{
+    "experiment_name": "lstm_125_rul",
+    "val_rmse": 13.293669514845098,
+    "best_epoch": 35,
+    "epochs_run": 45,
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "sequence_length": 30,
+    "hidden_size": 64,
+    "num_layers": 2,
+    "dropout": 0.3,
+    "rul_cap": 125,
+    "test_rmse": 14.9708,
+    "test_mae": 11.0859,
+    "test_nasa": 390.5944,
+    "baseline_rmse": 52.6249
+}

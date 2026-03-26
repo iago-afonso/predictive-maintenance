@@ -1,0 +1,13 @@
+{
+    "experiment_name": "lstm_full_rul",
+    "val_rmse": 31.089383133995177,
+    "best_epoch": 45,
+    "epochs_run": 50,
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "sequence_length": 30,
+    "hidden_size": 64,
+    "num_layers": 2,
+    "dropout": 0.3,
+    "rul_cap": null
+}
